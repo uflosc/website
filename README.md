@@ -22,9 +22,9 @@ python3 -m http.server 8110
 GitHub Pages via `.github/workflows/pages.yml` on every push to `main`. One-time setup: Repo → Settings → Pages →
 Source: **GitHub Actions**.
 
-**OPEN:** the domain (uflosc.org). Once it points here: set it as custom domain, **Enforce HTTPS**, and add
-`canonical`, `og:url` and an absolute `og:image` to `index.html` and `Canonical:` to `.well-known/security.txt`. Until
-then, `404.html` uses root paths that only resolve under a custom domain.
+Custom domain: **uflosc.org** (`canonical`, `og:url`, `og:image` in `index.html` and `Canonical:` in
+`.well-known/security.txt` name it); `404.html` uses root paths. uflosc.com, .eu and .de redirect here.
+**OPEN:** **Enforce HTTPS**, once GitHub has issued the certificate.
 
 ## Licence
 
