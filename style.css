@@ -53,6 +53,7 @@ section { padding: 64px 0; border-top: 1px solid var(--line); }
 section h2 { font: 400 14px var(--mono); color: var(--reed); margin: 0 0 24px; }
 section h2::before { content: "// "; color: var(--steel); }
 section > .wrap > p { color: var(--reed); max-width: 46em; margin: 0 0 24px; }
+section > .wrap > p.after { margin: 24px 0 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .cell { background: var(--panel); padding: 22px; }
 .cell h3 { margin: 0 0 8px; font: 700 15px var(--mono); }

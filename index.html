@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>uflosc – one cloud on any hardware, from a single machine to a provider</title>
-  <meta name="description" content="uflosc: one cloud on any hardware, from a single machine to a provider. Free software, a falkOSS project, in early development.">
+  <title>uflosc – one way to run every machine and every cloud</title>
+  <meta name="description" content="uflosc: one way to run every machine and every cloud – your own computers, rented servers and accounts at cloud providers. Free software, a falkOSS project, in early development.">
   <meta name="theme-color" content="#0B0F1A">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="uflosc">
-  <meta property="og:title" content="uflosc – one cloud on any hardware, from a single machine to a provider">
-  <meta property="og:description" content="One cloud on any hardware, from a single machine to a provider – free software, everything included.">
+  <meta property="og:title" content="uflosc – one way to run every machine and every cloud">
+  <meta property="og:description" content="Your own computers, rented servers and accounts at cloud providers under one interface – free software, everything included.">
   <meta property="og:url" content="https://uflosc.org/">
   <meta property="og:image" content="https://uflosc.org/social.png">
   <meta property="og:image:width" content="1280">
@@ -27,6 +27,7 @@
     <div class="wrap">
       <a href="./" aria-label="uflosc home"><img src="assets/uflosc-lockup-on-dark.svg" alt="uflosc"></a>
       <nav>
+        <a href="#connect">connect</a>
         <a href="#what">what</a>
         <a href="#name">name</a>
         <a href="#involved">get involved</a>
@@ -39,10 +40,10 @@
       <div class="wrap">
         <div>
           <p class="prompt"><b>~$</b> uflosc --about</p>
-          <h1>One cloud. Any hardware.<span class="cursor"></span></h1>
-          <p><strong>uflosc</strong> is planned as cloud software for everyone: it turns your own machines and rented servers into
-            one cloud, and the same software is meant to run at a provider. It is at its beginning: there is nothing to
-            install yet.</p>
+          <h1>One way to run every machine and every cloud.<span class="cursor"></span></h1>
+          <p><strong>uflosc</strong> is planned to bring your own computers, rented servers and accounts at cloud providers under
+            one interface, with one description of what should run. It is at its beginning: there is nothing to install
+            yet.</p>
           <div class="buttons">
             <a class="button primary" href="https://github.com/uflosc/whitepaper">./whitepaper</a>
             <a class="button" href="https://github.com/uflosc">github.com/uflosc</a>
@@ -52,12 +53,25 @@
       </div>
     </div>
 
+    <section id="connect">
+      <div class="wrap">
+        <h2>three ways to connect</h2>
+        <div class="grid">
+          <div class="cell"><h3>hypervisor</h3><p>Planned: uflosc on the bare machine, running virtual machines – first x86-64, then arm64, later RISC-V.</p></div>
+          <div class="cell"><h3>agent</h3><p>Planned for hosts: a small program on a system you already have, such as a Mac mini or a Linux server.</p></div>
+          <div class="cell"><h3>adapter</h3><p>Planned: a translator to another cloud, first IONOS, later others such as AWS, Google Cloud or Azure. Anyone can write one.</p></div>
+        </div>
+        <p class="after">One management layer and the same interface for all three. The goal is an open protocol that
+          providers can support themselves.</p>
+      </div>
+    </section>
+
     <section id="what">
       <div class="wrap">
         <h2>what it is</h2>
         <div class="grid">
-          <div class="cell"><h3>any hardware</h3><p>Planned for Macs, PCs and rented servers – joined into one cloud.</p></div>
-          <div class="cell"><h3>easy to move</h3><p>The goal: take machines, networks and data from one uflosc cloud to another.</p></div>
+          <div class="cell"><h3>europe first</h3><p>uflosc starts with a European provider. EU law gives customers the right to switch; uflosc is meant to make it practical.</p></div>
+          <div class="cell"><h3>easy to move</h3><p>The goal: move machines, networks and data from one cloud to another, with a plan you can read first.</p></div>
           <div class="cell"><h3>everything included</h3><p>One edition under AGPL-3.0-or-later, every feature free – for you and for providers.</p></div>
           <div class="cell"><h3>no telemetry</h3><p>Nothing phones home – only connections that are needed or that you start yourself.</p></div>
         </div>
