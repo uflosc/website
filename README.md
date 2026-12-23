@@ -24,7 +24,7 @@ Source: **GitHub Actions**.
 
 Custom domain: **uflosc.org** (`canonical`, `og:url`, `og:image` in `index.html` and `Canonical:` in
 `.well-known/security.txt` name it); `404.html` uses root paths. uflosc.com, .eu and .de redirect here.
-**OPEN:** **Enforce HTTPS**, once GitHub has issued the certificate.
+**Enforce HTTPS** is on.
 
 ## Licence
 
